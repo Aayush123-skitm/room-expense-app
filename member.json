@@ -1,0 +1,23 @@
+{
+    "PLRA01": {
+        "Name": "Aayush",
+        "Status": "Accountant"
+        
+    },
+    "PLRH02": {
+        "Name": "Harshit",
+        "Status": "Member Of Room"
+    },
+    "PLRK03": {
+        "Name": "Krishna",
+        "Status": "Member Of Room"
+    },
+    "PLRL04": {
+        "Name": "Lucky",
+        "Status": "Member Of Room"
+    },
+    "PLRV05": {
+        "Name": "Vishnu",
+        "Status": " Ex-ACCOUNTANT & Member Of Room"
+    }
+}
